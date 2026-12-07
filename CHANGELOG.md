@@ -1,8 +1,8 @@
 # Dreamsurf — Development history
 
-## v0.29.5.2 — Three Ways to Ride (release candidate)
+## v0.29.5.2 — Three Ways to Ride
 
-Consolidated changes since v0.28.2.7. Final Windows exports and runtime validation are pending.
+Consolidated changes since v0.28.2.7. [Published November 27, 2026](https://github.com/T3L3SIS/Dreamsurf/releases/tag/v0.29.5.2) with Windows x64, x32 and ARM64 archives and a separate Godot project ZIP.
 
 ### What's changed
 
@@ -42,7 +42,7 @@ Consolidated changes since v0.28.2.7. Final Windows exports and runtime validati
 - Independently widened the chosen-line allowance and delayed outward steering attenuation. Existing speed limits and edge rescue remain unchanged.
 
 ### Validation and release status
-The source archive passed ZIP integrity checks. Independent mathematical tests and 25 engine smoke tests are included; those engine tests have not been run by the build assistant. Final high-speed Flow playtesting, Windows export checks and distribution validation remain pending. See the [prepared release notes](docs/release-v0.29.5.2.md).
+The source archive passed ZIP integrity checks. Independent mathematical tests and 25 engine smoke tests are included; those engine tests have not been run by the build assistant. The [published release](https://github.com/T3L3SIS/Dreamsurf/releases/tag/v0.29.5.2) supplies the Windows exports. This changelog does not document the results of high-speed Flow playtesting or Windows runtime and distribution checks for this version.
 
 ---
 
