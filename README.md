@@ -43,9 +43,9 @@ A gentle, snowy slope with room to repeat tricks at lower speeds. Learn the move
 
 Dreamsurf is an independent, AI-assisted project built with Godot. It began as a small boardsport experiment and is evolving around the feel of riding, expressive animation and varied environments.
 
-**Next release candidate: v0.29.5.2.** The 0.29 development cycle reorganizes the underlying code, refines the plush rider, and substantially expands the terrain and trick possibilities across the three main modes.
+**Latest public release: [v0.29.5.2](https://github.com/T3L3SIS/Dreamsurf/releases/tag/v0.29.5.2).** The 0.29 development cycle reorganizes the underlying code, refines the plush rider, and substantially expands the terrain and trick possibilities across the three main modes.
 
-The [releases page](https://github.com/T3L3SIS/Dreamsurf/releases) lists the builds currently available to download. The [development history](CHANGELOG.md) covers the current candidate and previous public milestones.
+The [releases page](https://github.com/T3L3SIS/Dreamsurf/releases) lists the builds currently available to download. The [development history](CHANGELOG.md) covers this release and previous public milestones.
 
 ## Download and technical information
 
