@@ -20,4 +20,4 @@ For future builds, use official matching Godot templates, correct version metada
 ## Test scope
 For v0.28.2.7, the developer reported successful launches; the x64 and x32 archive CRCs, PE architecture and embedded resource equivalence were independently inspected. Broader hardware validation and ARM64 runtime testing remain outstanding.
 
-For v0.29.5.2, the source archive has been checked and its SHA-256 is listed. Final Windows exports have not yet been supplied or inspected. Do not use earlier versions' hashes to verify the new binaries.
+The [v0.29.5.2 release](https://github.com/T3L3SIS/Dreamsurf/releases/tag/v0.29.5.2) supplies x64 (64-bit Intel/AMD), x32 (32-bit Intel/AMD), and ARM64 Windows ZIPs, plus a separate Godot project ZIP. The source archive passed ZIP integrity checks; runtime and contents inspection for these Windows builds are not documented here. Use the matching v0.29.5.2 hashes in the [checksum list](SHA256SUMS.txt).
